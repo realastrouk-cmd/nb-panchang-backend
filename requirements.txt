@@ -1,0 +1,22 @@
+# Panchang API Backend Dependencies
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Data Validation
+pydantic==2.5.2
+
+# CORS Support
+python-multipart==0.0.6
+
+# Date/Time handling (if needed)
+python-dateutil==2.8.2
+
+# For deployment
+gunicorn==21.2.0
+
+# Development
+httpx==0.25.2  # For testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
