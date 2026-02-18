@@ -14,7 +14,7 @@ import os
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from panchang_calculator import get_panchang
-from city_database import CITIES, search_cities, get_city_by_name
+from app.city_database import CITIES, search_cities, get_city_by_name
 
 # Initialize FastAPI app
 app = FastAPI(
